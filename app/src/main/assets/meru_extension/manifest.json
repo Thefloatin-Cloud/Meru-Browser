@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "name": "Meru Core Power Tools",
+  "version": "1.1.0",
+  "description": "Built-in Meru Browser companion extension for cosmetic ad & AI summary blocking, fingerprint & WebRTC privacy guards, live CSS/JS editing, console capture, and media sniffing.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "meru-tools@merubrowser.app"
+    }
+  },
+  "permissions": [
+    "nativeMessaging",
+    "nativeMessagingFromContent",
+    "geckoViewAddons",
+    "privacy",
+    "proxy",
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+Meru Browser is a privacy-first, 100% open-source Android web browser powered by Mozilla GeckoView — built with zero Google Play Services, zero analytics, and zero telemetry.
+
+PRIVACY & NETWORK CONTROL
+• Mozilla GeckoView Engine: Native Enhanced Tracking Protection (Standard & Strict), HTTPS-Only mode, Safe Browsing, Global Privacy Control (GPC), WebRTC IP leak protection, and strictly isolated Private browsing with full session teardown.
+• Built-in Proxy Hub: Native Encrypted DNS (DoH) via GeckoView TRR (Cloudflare, Quad9, Mullvad, NextDNS, AdGuard, or Custom HTTPS), built-in WireGuard VPN tunnel support, Tor/Orbot routing, and custom SOCKS5/HTTP proxies with live IP checks.
+• Built-in Password Manager & Autofill: Hardware-backed Android Keystore AES-256-GCM encrypted vault gated by device biometrics/PIN, native login save/update/autofill prompts (never prompted in Private Mode), strong password generator, and CSV import/export.
+• Zero-Knowledge Encrypted Sync: PBKDF2-SHA256 + AES-256-GCM encrypted sync via Android SAF, self-hosted WebDAV, or private GitHub Gist.
+
+MODERN BROWSING & POWER TOOLS
+• Graphite Monochrome & 120 Hz Fluidity: True OLED Obsidian Dark and Alabaster Light themes, selectable Top, Bottom, or Split toolbars, adaptive 90/120/144 Hz refresh rate support, and smooth GPU-accelerated spring animations.
+• Tab Switcher & Tab Groups: 2-column thumbnail grid with Regular/Private isolation, stacked 2x2 Tab Group cards, drag-and-drop and multi-select grouping, swipe-to-close, and a collapsible quick group browsing strip.
+• Web Apps & Isolated Cloned PWAs: Install sites as distraction-free standalone Web Apps with home-screen shortcuts, or clone Web Apps into completely separate cookie/storage containers to run multiple accounts side by side.
+• Media & Playback Controls: Background audio playback, automatic Picture-in-Picture (PiP), Autoplay policy selector, DRM/EME toggle, fullscreen brightness/volume/seek swipe gestures, and playback speed controls.
+• Built-in Power Tools: Media Grabber (HLS/DASH/video sniffer & downloader), Reader Mode, Live CSS/JS Page Editor, interactive JS Console, AI Summary Blocker, QR Scanner & Share, and Save as PDF.
+
+100% Free & Open Source under GNU GPLv3.
+Source code: https://github.com/Thefloatin-Cloud/meru-browser-
