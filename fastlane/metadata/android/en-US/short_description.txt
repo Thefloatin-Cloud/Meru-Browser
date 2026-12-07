@@ -1,0 +1,1 @@
+Privacy-first GeckoView browser with Proxy Hub, Tab Groups, PWAs & 120 Hz UI

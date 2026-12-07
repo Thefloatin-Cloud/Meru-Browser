@@ -1,0 +1,10 @@
+Meru Browser v1.1.0 — First Public Open-Source Release (GNU GPLv3)
+
+• Mozilla GeckoView engine with Enhanced Tracking Protection, HTTPS-Only, GPC & isolated Private Mode
+• Graphite Monochrome OLED Dark & Alabaster Light UI with Top, Bottom & Split toolbar layouts
+• 2-column Tab Switcher with Tab Groups, drag-to-group, multi-select & collapsible Quick Group Strip
+• Built-in Proxy Hub with Encrypted DNS (DoH), WireGuard VPN, Tor/Orbot & custom SOCKS5/HTTP proxy support
+• Android Keystore encrypted Password Manager & biometric-gated Autofill + Strong Password Generator
+• Web Apps & PWAs Hub with isolated multi-account Web App cloning & standalone window mode
+• Media settings: Background Audio, Auto-PiP, Autoplay Policy, DRM toggle & fullscreen swipe gestures
+• 120 Hz high-refresh-rate support & unified GPU-accelerated motion animations
